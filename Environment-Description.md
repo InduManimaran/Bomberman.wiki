@@ -4,5 +4,10 @@ The dimension of the maze is 10 x 10.There are three types of cells in the maze 
 *  walls, that the bomberman cannot destroy  
 
 
+  
+   
+   
 
+![Environment](https://github.com/InduManimaran/Bomberman/blob/master/Images/an%20episode.png)   
 
+![](https://github.com/InduManimaran/Bomberman/blob/master/Images/Types%20of%20cells.png)
